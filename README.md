@@ -23,8 +23,8 @@ pip install opencv-python mediapipe
 
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/KULLANICI_ADIN/REPO_ADIN.git
-   cd REPO_ADIN
+   git clone https://github.com/MustafaEmirKaya/insan_tespit
+   cd insan_tespit
    ```
 
 2. Test etmek istediğiniz video dosyasını proje klasörüne `video3.mp4` adıyla ekleyin.
